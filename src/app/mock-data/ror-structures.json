@@ -1,0 +1,212 @@
+{
+  "ror_structures": {
+    "LGD23": {
+      "tenant_id": 1,
+      "fields": [
+        {
+          "id": 1,
+          "field_name": "khasra_number",
+          "display_name": "Khasra Number",
+          "field_type": "text",
+          "is_required": true,
+          "validation_rules": {
+            "min_length": 1,
+            "max_length": 20,
+            "pattern": "^[0-9]+$"
+          },
+          "display_order": 1,
+          "section": "land_details"
+        },
+        {
+          "id": 2,
+          "field_name": "khatauni_number",
+          "display_name": "Khatauni Number",
+          "field_type": "text",
+          "is_required": true,
+          "validation_rules": {
+            "min_length": 1,
+            "max_length": 15,
+            "pattern": "^[0-9]+$"
+          },
+          "display_order": 2,
+          "section": "land_details"
+        },
+        {
+          "id": 3,
+          "field_name": "land_area",
+          "display_name": "Land Area (in hectares)",
+          "field_type": "number",
+          "is_required": true,
+          "validation_rules": {
+            "min_value": 0.01,
+            "max_value": 1000
+          },
+          "display_order": 3,
+          "section": "land_details"
+        },
+        {
+          "id": 4,
+          "field_name": "land_type",
+          "display_name": "Type of Land",
+          "field_type": "select",
+          "is_required": true,
+          "options": ["Agricultural", "Residential", "Commercial", "Industrial", "Forest", "Government"],
+          "display_order": 4,
+          "section": "land_details"
+        },
+        {
+          "id": 5,
+          "field_name": "owner_name",
+          "display_name": "Owner Name",
+          "field_type": "text",
+          "is_required": true,
+          "validation_rules": {
+            "min_length": 2,
+            "max_length": 100,
+            "pattern": "^[a-zA-Z\\s]+$"
+          },
+          "display_order": 5,
+          "section": "owner_details"
+        },
+        {
+          "id": 6,
+          "field_name": "owner_mobile",
+          "display_name": "Mobile Number",
+          "field_type": "text",
+          "is_required": true,
+          "validation_rules": {
+            "pattern": "^[6-9][0-9]{9}$"
+          },
+          "display_order": 6,
+          "section": "owner_details"
+        },
+        {
+          "id": 7,
+          "field_name": "owner_address",
+          "display_name": "Address",
+          "field_type": "textarea",
+          "is_required": true,
+          "validation_rules": {
+            "min_length": 10,
+            "max_length": 500
+          },
+          "display_order": 7,
+          "section": "owner_details"
+        },
+        {
+          "id": 8,
+          "field_name": "dispute_description",
+          "display_name": "Description of Dispute",
+          "field_type": "textarea",
+          "is_required": true,
+          "validation_rules": {
+            "min_length": 20,
+            "max_length": 2000
+          },
+          "display_order": 8,
+          "section": "dispute_details"
+        },
+        {
+          "id": 9,
+          "field_name": "dispute_date",
+          "display_name": "Date of Dispute",
+          "field_type": "date",
+          "is_required": true,
+          "validation_rules": {
+            "max_date": "today"
+          },
+          "display_order": 9,
+          "section": "dispute_details"
+        },
+        {
+          "id": 10,
+          "field_name": "documents_attached",
+          "display_name": "Documents Attached",
+          "field_type": "file_upload",
+          "is_required": false,
+          "validation_rules": {
+            "allowed_types": ["pdf", "jpg", "jpeg", "png"],
+            "max_size": 5242880,
+            "max_files": 10
+          },
+          "display_order": 10,
+          "section": "documents"
+        }
+      ],
+      "sections": [
+        {
+          "name": "land_details",
+          "display_name": "Land Details",
+          "order": 1
+        },
+        {
+          "name": "owner_details",
+          "display_name": "Owner Details",
+          "order": 2
+        },
+        {
+          "name": "dispute_details",
+          "display_name": "Dispute Details",
+          "order": 3
+        },
+        {
+          "name": "documents",
+          "display_name": "Documents",
+          "order": 4
+        }
+      ]
+    },
+    "LGD09": {
+      "tenant_id": 2,
+      "fields": [
+        {
+          "id": 11,
+          "field_name": "plot_number",
+          "display_name": "Plot Number",
+          "field_type": "text",
+          "is_required": true,
+          "validation_rules": {
+            "min_length": 1,
+            "max_length": 25,
+            "pattern": "^[0-9A-Za-z]+$"
+          },
+          "display_order": 1,
+          "section": "land_details"
+        },
+        {
+          "id": 12,
+          "field_name": "village_name",
+          "display_name": "Village Name",
+          "field_type": "text",
+          "is_required": true,
+          "validation_rules": {
+            "min_length": 2,
+            "max_length": 50
+          },
+          "display_order": 2,
+          "section": "land_details"
+        },
+        {
+          "id": 13,
+          "field_name": "land_area_bigha",
+          "display_name": "Land Area (in Bigha)",
+          "field_type": "number",
+          "is_required": true,
+          "validation_rules": {
+            "min_value": 0.01,
+            "max_value": 100
+          },
+          "display_order": 3,
+          "section": "land_details"
+        }
+      ],
+      "sections": [
+        {
+          "name": "land_details",
+          "display_name": "Land Details",
+          "order": 1
+        }
+      ]
+    }
+  }
+}

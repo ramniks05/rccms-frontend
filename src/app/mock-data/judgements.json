@@ -1,0 +1,28 @@
+{
+  "judgements": {
+    "LGD23": {
+      "tenant_id": 1,
+      "judgements": [
+        {
+          "id": 1,
+          "case_id": 2,
+          "case_number": "MP/2024/002",
+          "judgement_number": "MP/JUD/2024/001",
+          "judgement_date": "2024-02-05T15:30:00Z",
+          "content": "JUDGEMENT\n\nIn the matter of appeal filed by Smt. Priya Sharma against the decision of Revenue Department regarding mutation of land in Khasra No. 789, Khatauni No. 101:\n\nFACTS:\nThe appellant has filed this appeal challenging the decision of the Revenue Department dated 15th January 2024, wherein the mutation application was rejected.\n\nARGUMENTS:\nThe appellant has argued that she is the legal heir of the deceased owner and has all the necessary documents to support her claim.\n\nDECISION:\nAfter careful consideration of the facts, arguments, and evidence presented:\n\n1. The appeal is hereby allowed.\n\n2. The decision of the Revenue Department dated 15th January 2024 is set aside.\n\n3. The mutation application of the appellant is approved.\n\n4. The revenue records shall be updated to reflect Smt. Priya Sharma as the owner of the said property.\n\n5. The appellant shall bear the cost of this proceeding.\n\nGiven under my hand and seal of the court this 5th day of February 2024.",
+          "signed_by": 4,
+          "signed_by_name": "Shri Suresh Kumar",
+          "signature_date": "2024-02-05T15:30:00Z",
+          "dsc_signature": "dsc_signature_hash_003",
+          "status": "signed",
+          "created_at": "2024-02-05T14:00:00Z",
+          "updated_at": "2024-02-05T15:30:00Z"
+        }
+      ]
+    },
+    "LGD09": {
+      "tenant_id": 2,
+      "judgements": []
+    }
+  }
+}

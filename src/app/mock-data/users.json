@@ -1,0 +1,195 @@
+{
+  "users": {
+    "LGD23": {
+      "tenant_id": 1,
+      "users": [
+        {
+          "id": 1,
+          "username": "superadmin",
+          "email": "superadmin@rccms.gov.in",
+          "role": "super_admin",
+          "name": "Super Administrator",
+          "mobile": "9876543299",
+          "is_active": true,
+          "created_at": "2024-01-15T10:00:00Z",
+          "permissions": [
+            "manage_tenants",
+            "manage_workflows",
+            "manage_court_hierarchy",
+            "manage_officers",
+            "manage_sections",
+            "view_all_cases",
+            "manage_system_config"
+          ]
+        },
+        {
+          "id": 2,
+          "username": "ram.sharma",
+          "email": "ram.sharma@mp.gov.in",
+          "role": "tehsildar",
+          "name": "Shri Ram Kumar Sharma",
+          "mobile": "9876543210",
+          "is_active": true,
+          "created_at": "2024-01-15T10:00:00Z",
+          "permissions": [
+            "case_registration",
+            "case_scrutiny",
+            "hearing_assignment",
+            "order_generation"
+          ]
+        },
+        {
+          "id": 3,
+          "username": "priya.singh",
+          "email": "priya.singh@mp.gov.in",
+          "role": "naib_tehsildar",
+          "name": "Smt. Priya Singh",
+          "mobile": "9876543211",
+          "is_active": true,
+          "created_at": "2024-01-15T10:00:00Z",
+          "permissions": [
+            "case_registration",
+            "case_scrutiny"
+          ]
+        },
+        {
+          "id": 4,
+          "username": "rajesh.verma",
+          "email": "rajesh.verma@mp.gov.in",
+          "role": "patwari",
+          "name": "Shri Rajesh Verma",
+          "mobile": "9876543212",
+          "is_active": true,
+          "created_at": "2024-01-15T10:00:00Z",
+          "permissions": [
+            "case_registration",
+            "document_management"
+          ]
+        },
+        {
+          "id": 5,
+          "username": "suresh.kumar",
+          "email": "suresh.kumar@mp.gov.in",
+          "role": "sdo",
+          "name": "Shri Suresh Kumar",
+          "mobile": "9876543213",
+          "is_active": true,
+          "created_at": "2024-01-15T10:00:00Z",
+          "permissions": [
+            "case_scrutiny",
+            "hearing_assignment",
+            "order_generation",
+            "judgement_generation"
+          ]
+        },
+        {
+          "id": 6,
+          "username": "citizen001",
+          "email": "ram.singh@email.com",
+          "role": "citizen",
+          "name": "Shri Ram Singh",
+          "mobile": "9876543230",
+          "is_active": true,
+          "created_at": "2024-01-20T10:00:00Z",
+          "permissions": [
+            "case_registration",
+            "case_tracking",
+            "document_upload"
+          ]
+        },
+        {
+          "id": 7,
+          "username": "citizen002",
+          "email": "priya.sharma@email.com",
+          "role": "citizen",
+          "name": "Smt. Priya Sharma",
+          "mobile": "9876543232",
+          "is_active": true,
+          "created_at": "2024-01-22T11:00:00Z",
+          "permissions": [
+            "case_registration",
+            "case_tracking",
+            "document_upload"
+          ]
+        }
+      ]
+    },
+    "LGD09": {
+      "tenant_id": 2,
+      "users": [
+        {
+          "id": 8,
+          "username": "ravi.kumar",
+          "email": "ravi.kumar@up.gov.in",
+          "role": "tehsildar_up",
+          "name": "Shri Ravi Kumar",
+          "mobile": "9876543220",
+          "is_active": true,
+          "created_at": "2024-02-01T10:00:00Z",
+          "permissions": [
+            "case_registration",
+            "case_verification"
+          ]
+        },
+        {
+          "id": 9,
+          "username": "geeta.devi",
+          "email": "geeta.devi@up.gov.in",
+          "role": "naib_tehsildar_up",
+          "name": "Smt. Geeta Devi",
+          "mobile": "9876543221",
+          "is_active": true,
+          "created_at": "2024-02-01T10:00:00Z",
+          "permissions": [
+            "case_registration"
+          ]
+        },
+        {
+          "id": 10,
+          "username": "citizen005",
+          "email": "amit.kumar@email.com",
+          "role": "citizen",
+          "name": "Shri Amit Kumar",
+          "mobile": "9876543236",
+          "is_active": true,
+          "created_at": "2024-02-05T10:00:00Z",
+          "permissions": [
+            "case_registration",
+            "case_tracking",
+            "document_upload"
+          ]
+        }
+      ]
+    }
+  },
+  "auth_tokens": {
+    "mock_jwt_token_1": {
+      "user_id": 1,
+      "tenant_id": 1,
+      "lgd_code": "LGD23",
+      "role": "super_admin",
+      "expires_at": "2024-12-31T23:59:59Z"
+    },
+    "mock_jwt_token_2": {
+      "user_id": 2,
+      "tenant_id": 1,
+      "lgd_code": "LGD23",
+      "role": "tehsildar",
+      "expires_at": "2024-12-31T23:59:59Z"
+    },
+    "mock_jwt_token_3": {
+      "user_id": 6,
+      "tenant_id": 1,
+      "lgd_code": "LGD23",
+      "role": "citizen",
+      "expires_at": "2024-12-31T23:59:59Z"
+    },
+    "mock_jwt_token_4": {
+      "user_id": 8,
+      "tenant_id": 2,
+      "lgd_code": "LGD09",
+      "role": "tehsildar_up",
+      "expires_at": "2024-12-31T23:59:59Z"
+    }
+  }
+}

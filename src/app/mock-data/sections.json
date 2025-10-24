@@ -1,0 +1,102 @@
+{
+  "sections": {
+    "LGD23": {
+      "tenant_id": 1,
+      "sections": [
+        {
+          "id": 1,
+          "section_code": "SEC001",
+          "section_name": "Land Dispute Cases",
+          "description": "Cases related to land ownership disputes",
+          "applicable_court_levels": ["tehsil", "district"],
+          "case_fee": 1000,
+          "is_active": true,
+          "created_at": "2024-01-15T10:00:00Z",
+          "workflow_id": 1
+        },
+        {
+          "id": 2,
+          "section_code": "SEC002",
+          "section_name": "Revenue Appeal Cases",
+          "description": "Appeal cases against revenue decisions",
+          "applicable_court_levels": ["district", "division"],
+          "case_fee": 2000,
+          "is_active": true,
+          "created_at": "2024-01-15T10:00:00Z",
+          "workflow_id": 1
+        },
+        {
+          "id": 3,
+          "section_code": "SEC003",
+          "section_name": "Mutation Cases",
+          "description": "Cases for land mutation and transfer",
+          "applicable_court_levels": ["tehsil"],
+          "case_fee": 500,
+          "is_active": true,
+          "created_at": "2024-01-15T10:00:00Z",
+          "workflow_id": 1
+        },
+        {
+          "id": 4,
+          "section_code": "SEC004",
+          "section_name": "Boundary Dispute Cases",
+          "description": "Cases related to land boundary disputes",
+          "applicable_court_levels": ["tehsil", "district"],
+          "case_fee": 1500,
+          "is_active": true,
+          "created_at": "2024-01-15T10:00:00Z",
+          "workflow_id": 1
+        },
+        {
+          "id": 5,
+          "section_code": "SEC005",
+          "section_name": "Tenancy Cases",
+          "description": "Cases related to tenancy disputes",
+          "applicable_court_levels": ["tehsil", "district"],
+          "case_fee": 800,
+          "is_active": true,
+          "created_at": "2024-01-15T10:00:00Z",
+          "workflow_id": 1
+        }
+      ]
+    },
+    "LGD09": {
+      "tenant_id": 2,
+      "sections": [
+        {
+          "id": 6,
+          "section_code": "UP001",
+          "section_name": "UP Land Dispute Cases",
+          "description": "Land dispute cases specific to Uttar Pradesh",
+          "applicable_court_levels": ["tehsil", "district"],
+          "case_fee": 1200,
+          "is_active": true,
+          "created_at": "2024-02-01T10:00:00Z",
+          "workflow_id": 2
+        },
+        {
+          "id": 7,
+          "section_code": "UP002",
+          "section_name": "UP Revenue Cases",
+          "description": "Revenue related cases in Uttar Pradesh",
+          "applicable_court_levels": ["district"],
+          "case_fee": 1800,
+          "is_active": true,
+          "created_at": "2024-02-01T10:00:00Z",
+          "workflow_id": 2
+        },
+        {
+          "id": 8,
+          "section_code": "UP003",
+          "section_name": "UP Mutation Cases",
+          "description": "Land mutation cases in Uttar Pradesh",
+          "applicable_court_levels": ["tehsil"],
+          "case_fee": 600,
+          "is_active": true,
+          "created_at": "2024-02-01T10:00:00Z",
+          "workflow_id": 2
+        }
+      ]
+    }
+  }
+}

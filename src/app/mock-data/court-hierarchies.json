@@ -1,0 +1,137 @@
+{
+  "court_hierarchies": {
+    "LGD23": {
+      "tenant_id": 1,
+      "courts": [
+        {
+          "id": 1,
+          "court_level": "tehsil",
+          "court_name": "Tehsil Revenue Court",
+          "jurisdiction": "Tehsil Level",
+          "parent_court_id": null,
+          "officers": [1, 2, 3],
+          "is_active": true,
+          "created_at": "2024-01-15T10:00:00Z"
+        },
+        {
+          "id": 2,
+          "court_level": "district",
+          "court_name": "District Revenue Court",
+          "jurisdiction": "District Level",
+          "parent_court_id": 1,
+          "officers": [4, 5, 6],
+          "is_active": true,
+          "created_at": "2024-01-15T10:00:00Z"
+        },
+        {
+          "id": 3,
+          "court_level": "division",
+          "court_name": "Division Revenue Court",
+          "jurisdiction": "Division Level",
+          "parent_court_id": 2,
+          "officers": [7, 8],
+          "is_active": true,
+          "created_at": "2024-01-15T10:00:00Z"
+        },
+        {
+          "id": 4,
+          "court_level": "high_court",
+          "court_name": "High Court Revenue Division",
+          "jurisdiction": "State Level",
+          "parent_court_id": 3,
+          "officers": [9, 10],
+          "is_active": true,
+          "created_at": "2024-01-15T10:00:00Z"
+        }
+      ],
+      "jurisdictions": [
+        {
+          "id": 1,
+          "name": "Bhopal Tehsil",
+          "court_id": 1,
+          "villages": ["Bhopal", "Berasia", "Phanda"],
+          "is_active": true
+        },
+        {
+          "id": 2,
+          "name": "Indore Tehsil",
+          "court_id": 1,
+          "villages": ["Indore", "Mhow", "Depalpur"],
+          "is_active": true
+        },
+        {
+          "id": 3,
+          "name": "Bhopal District",
+          "court_id": 2,
+          "tehsils": [1],
+          "is_active": true
+        },
+        {
+          "id": 4,
+          "name": "Indore District",
+          "court_id": 2,
+          "tehsils": [2],
+          "is_active": true
+        },
+        {
+          "id": 5,
+          "name": "Bhopal Division",
+          "court_id": 3,
+          "districts": [3, 4],
+          "is_active": true
+        }
+      ]
+    },
+    "LGD09": {
+      "tenant_id": 2,
+      "courts": [
+        {
+          "id": 5,
+          "court_level": "tehsil",
+          "court_name": "Tehsil Revenue Court",
+          "jurisdiction": "Tehsil Level",
+          "parent_court_id": null,
+          "officers": [11, 12],
+          "is_active": true,
+          "created_at": "2024-02-01T10:00:00Z"
+        },
+        {
+          "id": 6,
+          "court_level": "district",
+          "court_name": "District Revenue Court",
+          "jurisdiction": "District Level",
+          "parent_court_id": 5,
+          "officers": [13, 14, 15],
+          "is_active": true,
+          "created_at": "2024-02-01T10:00:00Z"
+        },
+        {
+          "id": 7,
+          "court_level": "high_court",
+          "court_name": "High Court Revenue Division",
+          "jurisdiction": "State Level",
+          "parent_court_id": 6,
+          "officers": [16, 17],
+          "is_active": true,
+          "created_at": "2024-02-01T10:00:00Z"
+        }
+      ],
+      "jurisdictions": [
+        {
+          "id": 6,
+          "name": "Lucknow Tehsil",
+          "court_id": 5,
+          "villages": ["Lucknow", "Malihabad", "Mohanlalganj"],
+          "is_active": true
+        },
+        {
+          "id": 7,
+          "name": "Lucknow District",
+          "court_id": 6,
+          "tehsils": [6],
+          "is_active": true
+        }
+      ]
+    }
+  }
+}

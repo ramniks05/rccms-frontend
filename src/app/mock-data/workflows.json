@@ -1,0 +1,289 @@
+{
+  "workflows": {
+    "LGD23": {
+      "tenant_id": 1,
+      "workflows": [
+        {
+          "id": 1,
+          "name": "Standard Case Workflow",
+          "description": "Standard workflow for revenue court cases",
+          "is_active": true,
+          "stages": [
+            {
+              "id": "registration",
+              "name": "Case Registration",
+              "description": "Initial case registration and scrutiny",
+              "order": 1,
+              "allowed_roles": ["citizen", "court_staff"],
+              "actions": [
+                {
+                  "name": "register_case",
+                  "label": "Register Case",
+                  "next_stage": "scrutiny"
+                }
+              ],
+              "is_initial": true
+            },
+            {
+              "id": "scrutiny",
+              "name": "Case Scrutiny",
+              "description": "Review and scrutiny of registered case",
+              "order": 2,
+              "allowed_roles": ["scrutiny_officer"],
+              "actions": [
+                {
+                  "name": "approve_case",
+                  "label": "Approve Case",
+                  "next_stage": "hearing_assignment"
+                },
+                {
+                  "name": "reject_case",
+                  "label": "Reject Case",
+                  "next_stage": "rejected"
+                },
+                {
+                  "name": "request_more_info",
+                  "label": "Request More Information",
+                  "next_stage": "pending_info"
+                }
+              ]
+            },
+            {
+              "id": "pending_info",
+              "name": "Pending Information",
+              "description": "Case pending for additional information",
+              "order": 3,
+              "allowed_roles": ["citizen", "court_staff"],
+              "actions": [
+                {
+                  "name": "provide_info",
+                  "label": "Provide Information",
+                  "next_stage": "scrutiny"
+                }
+              ]
+            },
+            {
+              "id": "hearing_assignment",
+              "name": "Hearing Assignment",
+              "description": "Assign case to appropriate court level",
+              "order": 4,
+              "allowed_roles": ["court_staff"],
+              "actions": [
+                {
+                  "name": "assign_to_tehsil",
+                  "label": "Assign to Tehsil Court",
+                  "next_stage": "hearing_scheduled"
+                },
+                {
+                  "name": "assign_to_district",
+                  "label": "Assign to District Court",
+                  "next_stage": "hearing_scheduled"
+                }
+              ]
+            },
+            {
+              "id": "hearing_scheduled",
+              "name": "Hearing Scheduled",
+              "description": "Hearing has been scheduled",
+              "order": 5,
+              "allowed_roles": ["presiding_officer"],
+              "actions": [
+                {
+                  "name": "conduct_hearing",
+                  "label": "Conduct Hearing",
+                  "next_stage": "hearing_conducted"
+                },
+                {
+                  "name": "adjourn_hearing",
+                  "label": "Adjourn Hearing",
+                  "next_stage": "hearing_adjourned"
+                }
+              ]
+            },
+            {
+              "id": "hearing_conducted",
+              "name": "Hearing Conducted",
+              "description": "Hearing has been conducted",
+              "order": 6,
+              "allowed_roles": ["presiding_officer"],
+              "actions": [
+                {
+                  "name": "generate_order",
+                  "label": "Generate Order",
+                  "next_stage": "order_generated"
+                },
+                {
+                  "name": "generate_judgement",
+                  "label": "Generate Judgement",
+                  "next_stage": "judgement_generated"
+                }
+              ]
+            },
+            {
+              "id": "order_generated",
+              "name": "Order Generated",
+              "description": "Order has been generated",
+              "order": 7,
+              "allowed_roles": ["presiding_officer"],
+              "actions": [
+                {
+                  "name": "sign_order",
+                  "label": "Sign Order",
+                  "next_stage": "order_signed"
+                }
+              ]
+            },
+            {
+              "id": "judgement_generated",
+              "name": "Judgement Generated",
+              "description": "Judgement has been generated",
+              "order": 8,
+              "allowed_roles": ["presiding_officer"],
+              "actions": [
+                {
+                  "name": "sign_judgement",
+                  "label": "Sign Judgement",
+                  "next_stage": "judgement_signed"
+                }
+              ]
+            },
+            {
+              "id": "order_signed",
+              "name": "Order Signed",
+              "description": "Order has been signed and finalized",
+              "order": 9,
+              "allowed_roles": [],
+              "actions": [],
+              "is_final": true
+            },
+            {
+              "id": "judgement_signed",
+              "name": "Judgement Signed",
+              "description": "Judgement has been signed and finalized",
+              "order": 10,
+              "allowed_roles": [],
+              "actions": [],
+              "is_final": true
+            },
+            {
+              "id": "rejected",
+              "name": "Case Rejected",
+              "description": "Case has been rejected",
+              "order": 11,
+              "allowed_roles": [],
+              "actions": [],
+              "is_final": true
+            },
+            {
+              "id": "hearing_adjourned",
+              "name": "Hearing Adjourned",
+              "description": "Hearing has been adjourned",
+              "order": 12,
+              "allowed_roles": ["presiding_officer"],
+              "actions": [
+                {
+                  "name": "reschedule_hearing",
+                  "label": "Reschedule Hearing",
+                  "next_stage": "hearing_scheduled"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "LGD09": {
+      "tenant_id": 2,
+      "workflows": [
+        {
+          "id": 2,
+          "name": "UP Revenue Case Workflow",
+          "description": "Custom workflow for Uttar Pradesh revenue cases",
+          "is_active": true,
+          "stages": [
+            {
+              "id": "registration",
+              "name": "Case Registration",
+              "description": "Initial case registration",
+              "order": 1,
+              "allowed_roles": ["citizen"],
+              "actions": [
+                {
+                  "name": "register_case",
+                  "label": "Register Case",
+                  "next_stage": "verification"
+                }
+              ],
+              "is_initial": true
+            },
+            {
+              "id": "verification",
+              "name": "Case Verification",
+              "description": "Verify case details",
+              "order": 2,
+              "allowed_roles": ["verification_officer"],
+              "actions": [
+                {
+                  "name": "verify_case",
+                  "label": "Verify Case",
+                  "next_stage": "hearing_assignment"
+                }
+              ]
+            },
+            {
+              "id": "hearing_assignment",
+              "name": "Hearing Assignment",
+              "description": "Assign case for hearing",
+              "order": 3,
+              "allowed_roles": ["court_staff"],
+              "actions": [
+                {
+                  "name": "assign_hearing",
+                  "label": "Assign Hearing",
+                  "next_stage": "hearing_scheduled"
+                }
+              ]
+            },
+            {
+              "id": "hearing_scheduled",
+              "name": "Hearing Scheduled",
+              "description": "Hearing has been scheduled",
+              "order": 4,
+              "allowed_roles": ["presiding_officer"],
+              "actions": [
+                {
+                  "name": "conduct_hearing",
+                  "label": "Conduct Hearing",
+                  "next_stage": "decision_pending"
+                }
+              ]
+            },
+            {
+              "id": "decision_pending",
+              "name": "Decision Pending",
+              "description": "Decision is pending",
+              "order": 5,
+              "allowed_roles": ["presiding_officer"],
+              "actions": [
+                {
+                  "name": "make_decision",
+                  "label": "Make Decision",
+                  "next_stage": "decision_made"
+                }
+              ]
+            },
+            {
+              "id": "decision_made",
+              "name": "Decision Made",
+              "description": "Decision has been made",
+              "order": 6,
+              "allowed_roles": [],
+              "actions": [],
+              "is_final": true
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

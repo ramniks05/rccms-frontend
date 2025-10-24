@@ -1,0 +1,350 @@
+{
+  "officers": {
+    "LGD23": {
+      "tenant_id": 1,
+      "officers": [
+        {
+          "id": 1,
+          "name": "Shri Ram Kumar Sharma",
+          "designation": "Tehsildar",
+          "court_level": "tehsil",
+          "court_id": 1,
+          "role_id": 1,
+          "mobile": "9876543210",
+          "email": "ram.sharma@mp.gov.in",
+          "is_active": true,
+          "created_at": "2024-01-15T10:00:00Z",
+          "permissions": [
+            "case_registration",
+            "case_scrutiny",
+            "hearing_assignment",
+            "order_generation"
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Smt. Priya Singh",
+          "designation": "Naib Tehsildar",
+          "court_level": "tehsil",
+          "court_id": 1,
+          "role_id": 2,
+          "mobile": "9876543211",
+          "email": "priya.singh@mp.gov.in",
+          "is_active": true,
+          "created_at": "2024-01-15T10:00:00Z",
+          "permissions": [
+            "case_registration",
+            "case_scrutiny"
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Shri Rajesh Verma",
+          "designation": "Patwari",
+          "court_level": "tehsil",
+          "court_id": 1,
+          "role_id": 3,
+          "mobile": "9876543212",
+          "email": "rajesh.verma@mp.gov.in",
+          "is_active": true,
+          "created_at": "2024-01-15T10:00:00Z",
+          "permissions": [
+            "case_registration",
+            "document_management"
+          ]
+        },
+        {
+          "id": 4,
+          "name": "Shri Suresh Kumar",
+          "designation": "Sub Divisional Officer",
+          "court_level": "district",
+          "court_id": 2,
+          "role_id": 4,
+          "mobile": "9876543213",
+          "email": "suresh.kumar@mp.gov.in",
+          "is_active": true,
+          "created_at": "2024-01-15T10:00:00Z",
+          "permissions": [
+            "case_scrutiny",
+            "hearing_assignment",
+            "order_generation",
+            "judgement_generation"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Smt. Anjali Patel",
+          "designation": "Revenue Inspector",
+          "court_level": "district",
+          "court_id": 2,
+          "role_id": 5,
+          "mobile": "9876543214",
+          "email": "anjali.patel@mp.gov.in",
+          "is_active": true,
+          "created_at": "2024-01-15T10:00:00Z",
+          "permissions": [
+            "case_scrutiny",
+            "hearing_management"
+          ]
+        },
+        {
+          "id": 6,
+          "name": "Shri Mohan Lal",
+          "designation": "Court Clerk",
+          "court_level": "district",
+          "court_id": 2,
+          "role_id": 6,
+          "mobile": "9876543215",
+          "email": "mohan.lal@mp.gov.in",
+          "is_active": true,
+          "created_at": "2024-01-15T10:00:00Z",
+          "permissions": [
+            "document_management",
+            "case_tracking"
+          ]
+        },
+        {
+          "id": 7,
+          "name": "Shri Ashok Tiwari",
+          "designation": "Additional Collector",
+          "court_level": "division",
+          "court_id": 3,
+          "role_id": 7,
+          "mobile": "9876543216",
+          "email": "ashok.tiwari@mp.gov.in",
+          "is_active": true,
+          "created_at": "2024-01-15T10:00:00Z",
+          "permissions": [
+            "appeal_management",
+            "order_generation",
+            "judgement_generation"
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Smt. Sunita Yadav",
+          "designation": "Revenue Officer",
+          "court_level": "division",
+          "court_id": 3,
+          "role_id": 8,
+          "mobile": "9876543217",
+          "email": "sunita.yadav@mp.gov.in",
+          "is_active": true,
+          "created_at": "2024-01-15T10:00:00Z",
+          "permissions": [
+            "appeal_management",
+            "case_scrutiny"
+          ]
+        },
+        {
+          "id": 9,
+          "name": "Shri Vikram Singh",
+          "designation": "District Judge",
+          "court_level": "high_court",
+          "court_id": 4,
+          "role_id": 9,
+          "mobile": "9876543218",
+          "email": "vikram.singh@mp.gov.in",
+          "is_active": true,
+          "created_at": "2024-01-15T10:00:00Z",
+          "permissions": [
+            "final_judgement",
+            "appeal_management"
+          ]
+        },
+        {
+          "id": 10,
+          "name": "Smt. Rekha Sharma",
+          "designation": "Additional District Judge",
+          "court_level": "high_court",
+          "court_id": 4,
+          "role_id": 10,
+          "mobile": "9876543219",
+          "email": "rekha.sharma@mp.gov.in",
+          "is_active": true,
+          "created_at": "2024-01-15T10:00:00Z",
+          "permissions": [
+            "final_judgement",
+            "order_generation"
+          ]
+        }
+      ],
+      "roles": [
+        {
+          "id": 1,
+          "name": "tehsildar",
+          "display_name": "Tehsildar",
+          "description": "Tehsil level officer with case management authority",
+          "permissions": [
+            "case_registration",
+            "case_scrutiny",
+            "hearing_assignment",
+            "order_generation"
+          ],
+          "is_active": true
+        },
+        {
+          "id": 2,
+          "name": "naib_tehsildar",
+          "display_name": "Naib Tehsildar",
+          "description": "Assistant Tehsildar for case registration and scrutiny",
+          "permissions": [
+            "case_registration",
+            "case_scrutiny"
+          ],
+          "is_active": true
+        },
+        {
+          "id": 3,
+          "name": "patwari",
+          "display_name": "Patwari",
+          "description": "Field level officer for case registration and documentation",
+          "permissions": [
+            "case_registration",
+            "document_management"
+          ],
+          "is_active": true
+        },
+        {
+          "id": 4,
+          "name": "sdo",
+          "display_name": "Sub Divisional Officer",
+          "description": "District level officer for case management",
+          "permissions": [
+            "case_scrutiny",
+            "hearing_assignment",
+            "order_generation",
+            "judgement_generation"
+          ],
+          "is_active": true
+        },
+        {
+          "id": 5,
+          "name": "revenue_inspector",
+          "display_name": "Revenue Inspector",
+          "description": "Revenue inspector for case scrutiny and hearing management",
+          "permissions": [
+            "case_scrutiny",
+            "hearing_management"
+          ],
+          "is_active": true
+        },
+        {
+          "id": 6,
+          "name": "court_clerk",
+          "display_name": "Court Clerk",
+          "description": "Court clerk for document management and case tracking",
+          "permissions": [
+            "document_management",
+            "case_tracking"
+          ],
+          "is_active": true
+        },
+        {
+          "id": 7,
+          "name": "additional_collector",
+          "display_name": "Additional Collector",
+          "description": "Division level officer for appeal management",
+          "permissions": [
+            "appeal_management",
+            "order_generation",
+            "judgement_generation"
+          ],
+          "is_active": true
+        },
+        {
+          "id": 8,
+          "name": "revenue_officer",
+          "display_name": "Revenue Officer",
+          "description": "Revenue officer for appeal and case management",
+          "permissions": [
+            "appeal_management",
+            "case_scrutiny"
+          ],
+          "is_active": true
+        },
+        {
+          "id": 9,
+          "name": "district_judge",
+          "display_name": "District Judge",
+          "description": "High court level judge for final judgements",
+          "permissions": [
+            "final_judgement",
+            "appeal_management"
+          ],
+          "is_active": true
+        },
+        {
+          "id": 10,
+          "name": "additional_district_judge",
+          "display_name": "Additional District Judge",
+          "description": "Additional district judge for judgements and orders",
+          "permissions": [
+            "final_judgement",
+            "order_generation"
+          ],
+          "is_active": true
+        }
+      ]
+    },
+    "LGD09": {
+      "tenant_id": 2,
+      "officers": [
+        {
+          "id": 11,
+          "name": "Shri Ravi Kumar",
+          "designation": "Tehsildar",
+          "court_level": "tehsil",
+          "court_id": 5,
+          "role_id": 11,
+          "mobile": "9876543220",
+          "email": "ravi.kumar@up.gov.in",
+          "is_active": true,
+          "created_at": "2024-02-01T10:00:00Z",
+          "permissions": [
+            "case_registration",
+            "case_verification"
+          ]
+        },
+        {
+          "id": 12,
+          "name": "Smt. Geeta Devi",
+          "designation": "Naib Tehsildar",
+          "court_level": "tehsil",
+          "court_id": 5,
+          "role_id": 12,
+          "mobile": "9876543221",
+          "email": "geeta.devi@up.gov.in",
+          "is_active": true,
+          "created_at": "2024-02-01T10:00:00Z",
+          "permissions": [
+            "case_registration"
+          ]
+        }
+      ],
+      "roles": [
+        {
+          "id": 11,
+          "name": "tehsildar_up",
+          "display_name": "Tehsildar (UP)",
+          "description": "Uttar Pradesh Tehsildar for case management",
+          "permissions": [
+            "case_registration",
+            "case_verification"
+          ],
+          "is_active": true
+        },
+        {
+          "id": 12,
+          "name": "naib_tehsildar_up",
+          "display_name": "Naib Tehsildar (UP)",
+          "description": "Uttar Pradesh Naib Tehsildar for case registration",
+          "permissions": [
+            "case_registration"
+          ],
+          "is_active": true
+        }
+      ]
+    }
+  }
+}

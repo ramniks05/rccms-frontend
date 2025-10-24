@@ -1,0 +1,79 @@
+{
+  "tenants": [
+    {
+      "id": 1,
+      "lgd_code": "LGD23",
+      "state_name": "Madhya Pradesh",
+      "state_code": "MP",
+      "db_host": "localhost",
+      "db_port": 5432,
+      "db_name": "rccms_mp",
+      "status": "active",
+      "created_at": "2024-01-15T10:00:00Z",
+      "features": {
+        "dsc": true,
+        "payment": true,
+        "sms": true,
+        "email": true,
+        "notification": true
+      },
+      "configuration": {
+        "case_number_prefix": "MP",
+        "auto_assign_officers": true,
+        "require_dsc_signature": true,
+        "payment_gateway": "razorpay",
+        "sms_provider": "twilio"
+      }
+    },
+    {
+      "id": 2,
+      "lgd_code": "LGD09",
+      "state_name": "Uttar Pradesh",
+      "state_code": "UP",
+      "db_host": "localhost",
+      "db_port": 5432,
+      "db_name": "rccms_up",
+      "status": "active",
+      "created_at": "2024-02-01T10:00:00Z",
+      "features": {
+        "dsc": true,
+        "payment": false,
+        "sms": true,
+        "email": true,
+        "notification": true
+      },
+      "configuration": {
+        "case_number_prefix": "UP",
+        "auto_assign_officers": false,
+        "require_dsc_signature": true,
+        "payment_gateway": null,
+        "sms_provider": "msg91"
+      }
+    },
+    {
+      "id": 3,
+      "lgd_code": "LGD10",
+      "state_name": "Bihar",
+      "state_code": "BR",
+      "db_host": "localhost",
+      "db_port": 5432,
+      "db_name": "rccms_bihar",
+      "status": "pending",
+      "created_at": "2024-02-15T10:00:00Z",
+      "features": {
+        "dsc": false,
+        "payment": false,
+        "sms": false,
+        "email": true,
+        "notification": false
+      },
+      "configuration": {
+        "case_number_prefix": "BR",
+        "auto_assign_officers": true,
+        "require_dsc_signature": false,
+        "payment_gateway": null,
+        "sms_provider": null
+      }
+    }
+  ]
+}
